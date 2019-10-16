@@ -1,0 +1,7 @@
+* [Introduction](https://github.com/proximax-storage/file-it/wiki/Introduction)
+* [Installation](https://github.com/proximax-storage/file-it/wiki/Installation)
+* [Registration](https://github.com/proximax-storage/file-it/wiki/Registration)
+* [Logging In](https://github.com/proximax-storage/file-it/wiki/Logging-In)
+* [User Profile](https://github.com/proximax-storage/file-it/wiki/User-Profile)
+* [Main Folders](https://github.com/proximax-storage/file-it/wiki/Main-Folders)
+* [Uploading a File](https://github.com/proximax-storage/file-it/wiki/Uploading-a-File)
