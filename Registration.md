@@ -4,7 +4,6 @@ To use the application, user should register first to acquire a username, privat
 
 * **Registration with Private Key** – this type of registration is for those users who registered previously and still has their Private Key. If provided during registration, a new account will be created but your previous account details will be re-used. 
 
-
 1. To start the registration, just launch the application then click on “Register” button.
 
 2. Registration form will be displayed. Network dropdown is expected to be pre-selected and disabled.
