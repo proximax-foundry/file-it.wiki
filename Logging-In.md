@@ -6,12 +6,14 @@ Before logging in, you can configure the network that you wish to connect to whi
 
 <p align="center">
 <img src="https://github.com/proximax-storage/file-it/blob/master/wiki%20images/Network%20Config%20Button.png">
+<br><i>Network Configuration Button</i>
 </p>
 
 2\. This will launch the “Network Configuration” pop-up. 
 
 <p align="center">
 <img src="https://github.com/proximax-storage/file-it/blob/master/wiki%20images/Network%20Config%20Popup.png">
+<br><i>Network Configuration Pop-up</i>
 </p>
 
 * **Network Dropdown** – allows you to select the network that you wish to configure. Values of the dropdown is pre-configured.
@@ -35,4 +37,12 @@ To log in, just launch the application, select your username then provide your p
 
 <p align="center">
 <img src="https://github.com/proximax-storage/file-it/blob/master/wiki%20images/Login%20Form.png">
+<br><i>Login Form</i>
+</p>
+
+If credentials are correct, the main application will be launched, otherwise, you will be notified that your password is incorrect.
+
+<p align="center">
+<img src="https://github.com/proximax-storage/file-it/blob/master/wiki%20images/Main%20Application.png">
+<br><i>Main Application</i>
 </p>
