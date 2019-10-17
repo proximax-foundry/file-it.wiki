@@ -7,8 +7,8 @@ To share a file, just click the <img src="https://user-images.githubusercontent.
 
 <ol type="A">
   <li><b>File Textbox</b> – contains the file name that you are about to share.</li>
-  <li><b>Name Textbox</b> – should contain the username of your friend you are sharing your file with.</li>
-  <li><b>Address Textbox </b>– should contain the address of the recipient you are sharing your file with. Address can be found by accessing the user profile as discussed in section 2.1 of this user manual.</li>
+  <li><b>Name Textbox</b> – should contain the username of the recipient.</li>
+  <li><b>Address Textbox </b>– should contain the address of the recipient. Address can be found by accessing the <a href="https://github.com/proximax-storage/file-it/wiki/User-Profile">user profile</a>.</li>
   <li><b>Type Dropdown</b> – allows you to select the type of file sharing you wish to perform.</li>
 <br>
   <ol>
