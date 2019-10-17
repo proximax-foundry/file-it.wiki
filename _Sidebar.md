@@ -1,5 +1,5 @@
 <ol>
-  <li><a href="https://github.com/proximax-storage/file-it/wiki/Introduction">Introduction</a></li>
+  <li><a href="https://github.com/proximax-storage/file-it/wiki">Home</a></li>
   <li><a href="https://github.com/proximax-storage/file-it/wiki/Installation">Getting Started</a></li>
     <ol>
      <li><a href="https://github.com/proximax-storage/file-it/wiki/Installation">Installation</a></li>
