@@ -5,3 +5,5 @@
 * [User Profile](https://github.com/proximax-storage/file-it/wiki/User-Profile)
 * [Main Folders](https://github.com/proximax-storage/file-it/wiki/Main-Folders)
 * [Uploading a File](https://github.com/proximax-storage/file-it/wiki/Uploading-a-File)
+* [Creating a Folder](https://github.com/proximax-storage/file-it/wiki/Creating-a-Folder)
+* [Network Configuration](https://github.com/proximax-storage/file-it/wiki/Network-Configuration)
