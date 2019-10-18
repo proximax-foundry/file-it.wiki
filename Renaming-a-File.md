@@ -10,3 +10,5 @@ Doing any of the two options above will make the filename editable. Just provide
 <img src="https://user-images.githubusercontent.com/56098414/67089312-de393880-f1d9-11e9-943d-5f058e3475a9.png">
 <br><i>Renaming a file</i>
 </p>
+
+This action is also applicable to a folder.
