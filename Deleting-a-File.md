@@ -4,3 +4,5 @@ To delete a file, just right click on it then click the "Delete" option. Click o
 <img src="https://user-images.githubusercontent.com/56098414/67088908-ecd32000-f1d8-11e9-9a4d-778b38445ccd.png">
 <br><i>Delete confirmation po-up</i>
 </p>
+
+This action is also applicable to a folder.
