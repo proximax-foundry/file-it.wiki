@@ -16,5 +16,11 @@
     <li><a href="https://github.com/proximax-storage/file-it/wiki/Night-Mode">Night Mode</a></li>
     <li><a href="https://github.com/proximax-storage/file-it/wiki/Logging-Out">Logging Out</a></li>
     <li><a href="https://github.com/proximax-storage/file-it/wiki/File-Search">File Search</a></li>
+    <li><a href="https://github.com/proximax-storage/file-it/wiki/File-Actions">File Actions</a></li>
+       <ol>
+          <li><a href="https://github.com/proximax-storage/file-it/wiki/Viewing-a-File">Viewing a File</a></li>
+          <li><a href="https://github.com/proximax-storage/file-it/wiki/Downloading-a-File">Downloading a File</a></li>
+          <li><a href="https://github.com/proximax-storage/file-it/wiki/Sharing-a-File">Sharing a File</a></li>
+       </ol>
     </ol>
 </ol>
