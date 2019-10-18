@@ -5,6 +5,7 @@
      <li><a href="https://github.com/proximax-storage/file-it/wiki/Installation">Installation</a></li>
      <li><a href="https://github.com/proximax-storage/file-it/wiki/Registration">Registration</a></li>
      <li><a href="https://github.com/proximax-storage/file-it/wiki/Logging-In">Logging In</a></li>
+     <li><a href="https://github.com/proximax-storage/file-it/wiki/Getting-Test-XPX">Getting Test XPX</a></li>
     </ol>
   <li><a href="https://github.com/proximax-storage/file-it/wiki/User-Profile">Main Application</a></li>
     <ol>
@@ -25,6 +26,11 @@
           <li><a href="https://github.com/proximax-storage/file-it/wiki/Editing-a-File">Editing a File</a></li>
           <li><a href="https://github.com/proximax-storage/file-it/wiki/Moving-a-File-to-Another-Folder">Moving File to Another Folder</a></li>
           <li><a href="https://github.com/proximax-storage/file-it/wiki/Viewing-Revision-History">Viewing File Revision History</a></li>
+          <li><a href="https://github.com/proximax-storage/file-it/wiki/Renaming-a-File">Renaming a File</a></li>
+          <li><a href="https://github.com/proximax-storage/file-it/wiki/Deleting-a-File">Deleting a File</a></li>
+
+
+
        </ol>
     <li><a href="https://github.com/proximax-storage/file-it/wiki/Node-Selection">Node Selection</a></li>
     </ol>
