@@ -21,6 +21,11 @@
           <li><a href="https://github.com/proximax-storage/file-it/wiki/Viewing-a-File">Viewing a File</a></li>
           <li><a href="https://github.com/proximax-storage/file-it/wiki/Downloading-a-File">Downloading a File</a></li>
           <li><a href="https://github.com/proximax-storage/file-it/wiki/Sharing-a-File">Sharing a File</a></li>
+          <li><a href="https://github.com/proximax-storage/file-it/wiki/Editing-a-File">Editing a File</a></li>
+          <li><a href="https://github.com/proximax-storage/file-it/wiki/Editing-a-File">Editing a File</a></li>
+          <li><a href="https://github.com/proximax-storage/file-it/wiki/Moving-a-File-to-Another-Folder">Moving File to Another Folder</a></li>
+          <li><a href="https://github.com/proximax-storage/file-it/wiki/Viewing-Revision-History">Viewing File Revision History</a></li>
        </ol>
+    <li><a href="https://github.com/proximax-storage/file-it/wiki/Node-Selection">Node Selection</a></li>
     </ol>
 </ol>
