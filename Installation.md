@@ -3,5 +3,6 @@ To install application, just double click on the installer but if you are using 
 </p>
 
 <p align="center">
-<img src="https://github.com/proximax-storage/file-it/blob/master/wiki%20images/Installation%20Image.png" class="center">
+<img src="https://user-images.githubusercontent.com/56098414/67089887-49373f00-f1db-11e9-9d48-342943d4029c.png" class="center">
+<br><i>Installing ProximaX File It!</i>
 </p>
