@@ -5,3 +5,5 @@ To move a file to another folder, just right click on the file then click “Mov
 <br><i>Move to Folder Pop-up</i>
 </p>
 
+This action is also applicable to a folder.
+
